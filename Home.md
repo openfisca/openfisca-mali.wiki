@@ -1,7 +1,6 @@
 # openfisca-mali
 
 ## Système socio-fiscal malien
- - [[IRPP]]
- - [[Cotisations sociales]]
+ - [[Impôt sur le revenu]]
 
 
