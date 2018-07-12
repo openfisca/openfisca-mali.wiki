@@ -1,4 +1,4 @@
-# Impôt sur le revenu
+# Impôt sur le revenu
 
 ## Impôt sur les traitements et les salaires (ITS)
 ## Impôt sur les revenus fonciers 
