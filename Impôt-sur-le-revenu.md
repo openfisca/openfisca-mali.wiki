@@ -4,7 +4,19 @@ La source de ces informations provient du Code Général des Impôts du Mali, ai
 ## Impôt sur les traitements et les salaires (ITS)
 Source : Pour cette section, les informations peuvent être retrouvées spécifiquement de la page 17 à 21, du document technique du FMI - Partie II (Fiscalité directe), Sous-partie B. "L'imposition" des salaires. Également dans les articles 1 à 13 du Code Général des Impôts du Mali. 
 
-L'impôt sur les Traitements et les Salaires est applicable à toutes les sommes payées dans l'année aux salariés par les employeurs publics et privés. Il couvre les revenus d'emploi, les commissions, les primes, les pourboires et toutes autres indemnités ou émoluments reçus à titre de revenu d'emploi (ART 1 du CGI). Sont également passibles de cet impôt les pensions, rentes viagères, et les rémunérations allouées aux dirigeants de sociétés par actions (ART 2 du CGI). Est affranchi de l'impôt : allocations familiales, indemnités de licenciements, retraite des combattants (ART 3 du CGI). 
+L'impôt sur les Traitements et les Salaires est applicable à toutes les sommes payées dans l'année aux salariés par les employeurs publics et privés. Il couvre (ART 1 du CGI):
+
+- les revenus d'emploi, 
+- les commissions, 
+- les primes, 
+- les pourboires et toutes autres indemnités ou émoluments reçus à titre de revenu d'emploi. 
+
+Sont également passibles de cet impôt (ART 2 du CGI):
+ - les pensions, 
+ - rentes viagères, 
+ - et les rémunérations allouées aux dirigeants de sociétés par actions. 
+
+Est affranchi de l'impôt : allocations familiales, indemnités de licenciements, retraite des combattants (ART 3 du CGI). 
 
 ### Qui est imposable ? 
 Toute personne qui résident habituellement au Mali et y exercent une activité rémunéré ou y perçoivent des revenus imposables, quels que soient leur statut ou leur nationalité (ART 4 du CGI).
