@@ -43,7 +43,7 @@ Sont imposés : les revenus des immeubles bâtis, tels que
 - manufactures, usines, etc. 
 lorsqu'ils ne sont pas inclus dans les bénéfices d'une société passible de l'IS (ART 14 du CGI).
 
-Sont exonérés : (notamment) les immeubles non loués occupés par le propriétaire et/ou les membres de sa famille légalement à sa charge.
+Sont exonérés (ART 16 du CGI): (notamment) les immeubles non loués occupés par le propriétaire et/ou les membres de sa famille légalement à sa charge.
 
 ## Impôt sur les revenus des valeurs mobilières (IRVM)
 Note : EMOP ne nous permet pas de mesurer l'IRVM.
