@@ -71,7 +71,7 @@ Sont affranchis de l'impôt (ART 47 du CGI):
 ## Impôt sur les bénéfices agricoles (IBA)
 Note : d'après le document technique du FMI, les entreprises du secteur agricole e sont pas assujetties à l'IS-BIC, mais à l'IBA. En revanche, aucun impôt n'est prélevé sur ce secteur d'activité car le décret de l'IBA n'a jamais été promulgué (Point 9 du document technique).
 
-##Taxe sur les plus-values de cession réalisées par les particuliers
+## Taxe sur les plus-values de cession réalisées par les particuliers
 Note : EMOP ne nous permet pas de mesurer la taxe sur les plus-values.
 
 La taxe concerne les plus-values réalisées par les particuliers lors de la cession à titre onéreux de bien ou de droits (ART 121 et 122 du CGI) : 
