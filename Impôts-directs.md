@@ -48,6 +48,8 @@ Les taux applicables par tranches de revenus sont disponible à l'article 10 du 
 
 D'après l'ART 11, la réduction pour charge de famille applicable à l'impôt brut est déterminée comme suit : 
 
+| Réductions familiales                                   | Taux  |
+|---------------------------------------------------------|-------|
 | Célibataire, divorcé-e ou veuf-ve, sans enfant à charge | 0 %   |
 | Marié-e, sans enfant à charge                           | 10 %  |
 | Par enfant à charge, jusqu'au dixième inclus            | 2,5 % |
