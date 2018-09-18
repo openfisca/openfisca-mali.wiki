@@ -34,6 +34,13 @@ L'ITS est calculé par (ART 9 du CGI):
 
 Les taux applicables par tranches de revenus sont disponible à l'article 10 du CGI.
 
+-----------------------------
+| Tranches de revenu | Taux |
+| 0 à 175 000
+|
+|
+
+
 ## Impôt sur les revenus fonciers  (IRF)
 Note : EMOP ne nous permet pas de mesurer l'IRF.
 
