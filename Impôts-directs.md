@@ -34,12 +34,26 @@ L'ITS est calculé par (ART 9 du CGI):
 
 Les taux applicables par tranches de revenus sont disponible à l'article 10 du CGI.
 
------------------------------
-| Tranches de revenu | Taux |
-| 0 à 175 000
-|
-|
+---------------------------------
+| Tranches de revenu     | Taux |
+| 0 à 175 000            | 0%   |
+| 175 001 à 600 000      | 5 %  |
+| 600 001 à 1 200 000    | 13 % |
+| 1 200 001 à 1 800 000  | 20 % |
+| 1 800 001 à 2 400 000  | 28 % |
+| 2 400 001 à 3 500 000  | 34 % |
+| Au delà de 3 500 000   | 40 % |
+--------------------------------
 
+D'après l'ART 11, la réduction pour charge de famille applicable à l'impôt brut est déterminée comme suit : 
+
+-------------------------------------------------------------------
+| Célibataire, divorcé-e ou veuf-ve, sans enfant à charge | 0 %   |
+| Marié-e, sans enfant à charge                           | 10 %  |
+| Par enfant à charge, jusqu'au dixième inclus            | 2,5 % |
+-------------------------------------------------------------------
+
+NB : L'ART 11 précise que "Les époux qui le souhaitent, peuvent demander expressément la répartition entre eux du taux de réduction globale attachée aux enfants à charge, à la condition que ce taux demeure inchangé. "
 
 ## Impôt sur les revenus fonciers  (IRF)
 Note : EMOP ne nous permet pas de mesurer l'IRF.
