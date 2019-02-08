@@ -111,7 +111,7 @@ Note : EMOP ne nous permet pas de mesurer la contribution des patentes et licenc
 La contribution des patentes et des licences s'applique à toute personne malienne ou étrangère qui exerce au Mali un commerce ou une profession (ART 130 du CGI).
 Il existe un droit fixe, qui dépend du chiffre d'affaire et du type d'entreprise ; ainsi qu'un droit proportionnel, selon la valeur locative des locaux (ART 134 du CGI). 
 
-#Les impôts forfaitaires sur le revenu
+# Les impôts forfaitaires sur le revenu
 
 ## La Taxe de voirie
 Note : Il s'agit vraisemblablement d'une source de revenus pour les administrations régionales, et non pour le gouvernement central. Il n'est pas certain qu'il faille l'inclure. 
@@ -142,7 +142,7 @@ Note : EMOP ne nous permet pas de calculer la taxe sur le bétail.
 
 La taxe sur le bétail est annuelle, s'applique pour tout animal détenu (ART A57 du CGI), et son montant dépend du type de bétail possédé (ART 158 du CGI). Ne sont pas retenus les bœufs de traits et de labour, ainsi que les animaux possédés par les contribuables passibles de l'IBA (ART 156 du CGI).
 
-#Les impôts assimilés aux impôts directs
+# Les impôts assimilés aux impôts directs
 
 ## La contribution forfaitaire à la charge des employeurs
 Elle s'applique à tous les particuliers et sociétés passible de l'IS-BIC et de l'IBA (ART 159 du CGI). Elle est calculée sur le montant brut des rémunérations, traitements, salariés, indemnités payés à l'ensemble de leur personnel y compris la valeur réelle des avantages en nature. Le taux est fixé à 5,5% (ART 160 du CGI).
