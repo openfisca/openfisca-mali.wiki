@@ -1,6 +1,6 @@
 Table: Coût unitaire des services de l'éducation au Mali
 
-| Coût total (milliard FCFA) 	| Nombre d’élèves dans le public (annuaire stat 2011) 	| Coût unitaire 	|  	|
-|----------------------------	|-----------------------------------------------------	|---------------	|---------	|
+| Niveau 	| Coût total (milliard FCFA) 	| Nombre d’élèves dans le public (annuaire stat 2011) 	| Coût unitaire 	|
+|--------------------	|----------------------------	|-----------------------------------------------------	|---------------	|
 | Basic Education 	| 183 	| 1,759,432 	| 104,011 	|
 | Tertiary Education 	| 73 	| 112,544 	| 648,633 	|
