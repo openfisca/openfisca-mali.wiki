@@ -4,3 +4,5 @@ Table: Coût unitaire des services de l'éducation au Mali
 |--------------------	|----------------------------	|-----------------------------------------------------	|---------------	|
 | Basic Education 	| 183 	| 1 759 432 	| 104 011 	|
 | Tertiary Education 	| 73 	| 112 544 	| 648 633 	|
+
+Sources: IMF Country Report No. 14/337 ; ANNUAIRE SYNTHETIQUE NATIONAL DES STATISTIQUES DE L’ENSEIGNEMENT FONDAMENTAL
