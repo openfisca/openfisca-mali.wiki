@@ -1,6 +1,6 @@
 # openfisca-mali
 
 ## Système socio-fiscal malien
- - [[Impôt direct]]
+ - [[Impôts directs]]
 
 
