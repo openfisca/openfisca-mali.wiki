@@ -85,7 +85,7 @@ Note : EMOP ne nous permet pas de mesurer l'IS-BIC.
 Sont imposés : (notamment) les bénéfices des professions commerciales, industrielles, artisanales, libérales ainsi que les rémunérations allouées sous forme d'honoraires à toute personne exerçant une activité professionnelle (ART 43 du CGI).
 
 Sont affranchis de l'impôt (ART 47 du CGI): 
-- les sociétés coopératives de consommation, 
+- les sociétés coopératives de consommation qui se bornent à grouper des commandes de leurs adhérents et à distribuer dans leurs magasins de dépôt les denrées, produits ou marchandises qui ont fait l’objet de ces commandes 
 - les caisses de crédit agricole mutuel, 
 - les sociétés de secours mutuels, ... .
 
