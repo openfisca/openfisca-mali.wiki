@@ -80,7 +80,6 @@ Sont imposés : (notamment) (ART 23 du CGI)
 Sont exonérés : (notamment) les intérêts des sommes inscrites sur les livrets de compte d'épargne (ART 31 du CGI).
 
 ## Impôt sur les bénéfices industriels et commerciaux (IS-BIC)
-Note : EMOP ne nous permet pas de mesurer l'IS-BIC.
 
 Sont imposés : (notamment) les bénéfices des professions commerciales, industrielles, artisanales, libérales ainsi que les rémunérations allouées sous forme d'honoraires à toute personne exerçant une activité professionnelle (ART 43 du CGI).
 
