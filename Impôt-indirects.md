@@ -14,3 +14,13 @@
 1. Matériels informatiques
 2. Matériels agricoles
 3. Production d'énergie solaire
+
+# Impôt Spécial sur Certains Produits (ISCP)
+
+| Alcohol 	| 10 to 45% 	|
+|-------------------------	|-----------	|
+| Soda 	| 0 to 20% 	|
+| Cigarettes 	| 10 to 40% 	|
+| Cola nuts 	| 10 to 30% 	|
+| Weapons and ammunitions 	| 15 to 40% 	|
+| Mining products 	| 0 to 3% 	|
