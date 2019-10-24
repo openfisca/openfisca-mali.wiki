@@ -33,3 +33,13 @@
 | Gasoline 	| 7 528 FCFA par hectolitre 	|
 | Diesel fuel 	| 4 007 FCFA par hectolitre 	|
 | Petroleum 	| 355 FCFA par hectolitre 	|
+
+# Taxe sur les droits de douanes
+
+| Droits de douanes 	| Taux 	|
+|----------------------------------------------------------------------------------------------	|------	|
+| Biens sociaux (appareils pharmaceutiques, médicaux, chirurgicaux, livres, etc.) 	| 0% 	|
+| Marchandises, matériaux de base, biens d’équipement, etc. 	| 5% 	|
+| Consommation intermédiaire 	| 10% 	|
+| Produits de consommation finale et tout produit non inclus dans les 3 catégories précédentes 	| 20% 	|
+| Biens spécifiques pour le développement économique et social (Biens stratégiques) 	| 35% 	|
