@@ -26,6 +26,12 @@
 | Armes et munitions	| 15 to 40% 	|
 | Produits miniers	| 0 to 3% 	|
 
+# Taxe sur les Activités Financières (TAF)
+
+| Taxe sur les transactions bancaires 	| 15% 	|
+|----------------------------------------------------	|-----	|
+| Taxe sur les transactions de vente à l'exportation 	| 7% 	|
+
 # Taxe Intérieure sur les Produits Pétroliers (TIPP)
 
 | Produits 	| Taxe 	|
