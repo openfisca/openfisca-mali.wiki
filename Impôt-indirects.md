@@ -17,6 +17,8 @@
 
 # Impôt Spécial sur Certains Produits (ISCP)
 
+- Voir article 240
+
 | Produits 	| Taux 	|
 |-------------------------	|-----------	|
 | Alcool 	| 10 to 45% 	|
@@ -28,12 +30,16 @@
 
 # Taxe sur les Activités Financières (TAF)
 
+- Voir article 249
+
 | TAF 	| Taux 	|
 |----------------------------------------------------	|-----	|
 Taxe sur les transactions bancaires 	| 15% 	|
 | Taxe sur les transactions de vente à l'exportation 	| 7% 	|
 
 # Taxe Intérieure sur les Produits Pétroliers (TIPP)
+
+- Voir rapport d'assistance technique du FMI No. 14/31 (Fev 2014): "Mécanisme de Tarification Automatique des Produits Pétroliers"
 
 | Produits 	| Taxe 	|
 |-------------	|---------------------------	|
@@ -42,6 +48,8 @@ Taxe sur les transactions bancaires 	| 15% 	|
 | Petroleum 	| 355 FCFA par hectolitre 	|
 
 # Taxe sur les droits de douanes
+
+- TEC CEDEAO: https://douanes.gouv.ml/code-des-douanes
 
 | Droits de douanes 	| Taux 	|
 |----------------------------------------------------------------------------------------------	|------	|
