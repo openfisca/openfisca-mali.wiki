@@ -28,7 +28,8 @@
 
 # Taxe Intérieure sur les Produits Pétroliers (TIPP)
 
-| Gasoline 	| 7 528 FCFA par hectolitre 	|
+| Produits 	| Taxe 	|
 |-------------	|---------------------------	|
+| Gasoline 	| 7 528 FCFA par hectolitre 	|
 | Diesel fuel 	| 4 007 FCFA par hectolitre 	|
 | Petroleum 	| 355 FCFA par hectolitre 	|
