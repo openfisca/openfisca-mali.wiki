@@ -28,8 +28,9 @@
 
 # Taxe sur les Activités Financières (TAF)
 
-| Taxe sur les transactions bancaires 	| 15% 	|
+| TAF 	| Taux 	|
 |----------------------------------------------------	|-----	|
+Taxe sur les transactions bancaires 	| 15% 	|
 | Taxe sur les transactions de vente à l'exportation 	| 7% 	|
 
 # Taxe Intérieure sur les Produits Pétroliers (TIPP)
