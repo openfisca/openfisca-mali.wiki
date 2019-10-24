@@ -19,9 +19,9 @@
 
 | Produits 	| Taux 	|
 |-------------------------	|-----------	|
-| Alcohol 	| 10 to 45% 	|
-| Soda 	| 0 to 20% 	|
+| Alcool 	| 10 to 45% 	|
+| Boisson gazeuse 	| 0 to 20% 	|
 | Cigarettes 	| 10 to 40% 	|
-| Cola nuts 	| 10 to 30% 	|
-| Weapons and ammunitions 	| 15 to 40% 	|
-| Mining products 	| 0 to 3% 	|
+| Noix de cola	| 10 to 30% 	|
+| Armes et munitions	| 15 to 40% 	|
+| Produits miniers	| 0 to 3% 	|
