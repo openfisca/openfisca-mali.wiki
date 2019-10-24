@@ -25,3 +25,10 @@
 | Noix de cola	| 10 to 30% 	|
 | Armes et munitions	| 15 to 40% 	|
 | Produits miniers	| 0 to 3% 	|
+
+# Taxe Intérieure sur les Produits Pétroliers (TIPP)
+
+| Gasoline 	| 7 528 FCFA par hectolitre 	|
+|-------------	|---------------------------	|
+| Diesel fuel 	| 4 007 FCFA par hectolitre 	|
+| Petroleum 	| 355 FCFA par hectolitre 	|
