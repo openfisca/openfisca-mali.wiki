@@ -9,7 +9,8 @@
 3. Services bancaires et d'assurance
 4. Certains produits de première nécessité et produits pharmaceutiques (voir art. 195)
 
-- Une loi est venue modifier la liste des produits exonérés en instituant une taxe de 5% sur certains produits dont les matériels agricoles et informatiques entre autres (http://www.izf.net/content/fiscalit-des-entreprises-mali). Cette loi concerne principalement les catégories suivantes:
+- Une loi (n°2011-078 du 23 décembre 2011a) est venue modifier la liste des produits exonérés en instituant une taxe de 5% sur certains produits dont les matériels agricoles et informatiques entre autres (http://www.izf.net/content/fiscalit-des-entreprises-mali). Cette loi concerne principalement les catégories suivantes:
 
 1. Matériels informatiques
-2. Production d'énergie solaire
+2. Matériels agricoles
+3. Production d'énergie solaire
