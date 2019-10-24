@@ -17,8 +17,9 @@
 
 # Impôt Spécial sur Certains Produits (ISCP)
 
-| Alcohol 	| 10 to 45% 	|
+| Produits 	| Taux 	|
 |-------------------------	|-----------	|
+| Alcohol 	| 10 to 45% 	|
 | Soda 	| 0 to 20% 	|
 | Cigarettes 	| 10 to 40% 	|
 | Cola nuts 	| 10 to 30% 	|
