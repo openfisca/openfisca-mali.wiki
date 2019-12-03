@@ -1,3 +1,8 @@
+* Définition d'un enfant à charge
+
+Ce sont les enfants mineurs ou infirmes ou âgé de moins de 25 ans lorsque ceux-ci sont étudiants ou bien accomplissent la durée légale de leur service militaire (art 12).
+
+
 * La réduction pour charge de famille applicable à l'impôt brut est déterminée comme suit (art 11): 
 
 | Réductions familiales                                   | Taux  |
